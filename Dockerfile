@@ -1,4 +1,4 @@
-FROM debian:12.11
+FROM debian:bookworm
 
 # default screen size
 ENV XRES=1280x800x24

@@ -8,8 +8,8 @@ A lightweight (519 MB) Linux workstation based on [Debian](https://debian.org/).
 
 but it is not a fork of any of them.
 
-**Last update**: 25 June 2025.  
-**Base image**: [Debian 12.11 bookworm](https://hub.docker.com/_/debian/)
+**Last update**: 7 November 2025.  
+**Base image**: [Debian 12.12 bookworm](https://hub.docker.com/_/debian/)
 
 
 ## Main packages
