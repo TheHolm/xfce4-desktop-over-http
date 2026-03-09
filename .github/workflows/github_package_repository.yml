@@ -35,6 +35,6 @@ jobs:
           push: true
           tags: |
             theholm/xfce4-desktop-over-http:latest
-            theholm/xfce4-desktop-over-http:12.12.0
+            theholm/xfce4-desktop-over-http:12.13.0
             ghcr.io/theholm/xfce4-desktop-over-http:latest
-            ghcr.io/theholm/xfce4-desktop-over-http:12.12.0
+            ghcr.io/theholm/xfce4-desktop-over-http:12.13.0
